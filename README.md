@@ -3,7 +3,7 @@
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/Gemini-Prompt-Engineering-App.git
+git clone https://github.com/ankit-amore/gemini-prompt-engineering-app.git
 ```
 
 ### Move to the Project Folder
